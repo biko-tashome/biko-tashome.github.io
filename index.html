@@ -5,27 +5,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Bikila Tashome Yadasa | AI Student & Innovator</title>
+    <title>Bikila Tashome Yadasa | AI Innovator & Founder of QE'EE AI</title>
 
-    <meta name="description" content="Official personal website of Bikila Tashome Yadasa, Artificial Intelligence student, innovator, developer, and founder of QE'EE AI in Ethiopia.">
+    <meta name="description" content="Meet Bikila Tashome Yadasa, an Ethiopian Artificial Intelligence student, innovator, technology entrepreneur, and founder of QE'EE AI. Exploring AI, machine learning, and technology-driven solutions for global challenges.">
 
     <meta name="author" content="Bikila Tashome Yadasa">
 
-    <meta name="keywords" content="Bikila Tashome Yadasa, Bikila Tashome, Artificial Intelligence, Ethiopia, QE'EE AI, AI Student">
+    <meta name="keywords" content="Bikila Tashome Yadasa, Bikila Tashome, Ethiopian AI Innovator, Artificial Intelligence Ethiopia, AI Student, QE'EE AI, Technology Entrepreneur, Machine Learning, EduAI Hub">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://biko-tashome.github.io/">
 
     <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="dgz0KBcQlZjrH9CdFZvDSEDsho_koK1Wvm7ziNnj9y0" />
 
     <!-- Social Media Preview -->
-    <meta property="og:title" content="Bikila Tashome Yadasa">
-    <meta property="og:description" content="Artificial Intelligence Student, Innovator and Founder of QE'EE AI.">
+    <meta property="og:title" content="Bikila Tashome Yadasa | AI Innovator">
+    <meta property="og:description" content="Artificial Intelligence student, innovator, technology entrepreneur, and founder of QE'EE AI from Ethiopia.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://biko-tashome.github.io/">
+    <meta property="og:site_name" content="Bikila Tashome Yadasa">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Bikila Tashome Yadasa">
+    <meta name="twitter:description" content="AI Student | Innovator | Technology Entrepreneur | Founder of QE'EE AI">
+
+    <!-- Google Person Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Bikila Tashome Yadasa",
+      "url": "https://biko-tashome.github.io/",
+      "description": "Artificial Intelligence student, innovator, technology entrepreneur, and founder of QE'EE AI in Ethiopia. Interested in artificial intelligence, machine learning, educational technology, and practical innovation.",
+      "jobTitle": "Artificial Intelligence Student, Innovator and Technology Entrepreneur",
+      "nationality": {
+        "@type": "Country",
+        "name": "Ethiopia"
+      },
+      "affiliation": {
+        "@type": "EducationalOrganization",
+        "name": "ETHIOPIAN TECHNICAL EXCELLANCE INSTITUTE"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/bikila-tashome-3a9878352/",
+        "https://github.com/biko-tashome",
+        "https://x.com/BikilaTash"
+      ],
+      "knowsAbout": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Python Programming",
+        "Software Development",
+        "Educational Technology",
+        "AI Innovation",
+        "Technology Entrepreneurship"
+      ]
+    }
+    </script>
 
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
@@ -41,6 +89,7 @@
             justify-content: space-between;
             align-items: center;
             border-bottom: 1px solid #263247;
+            background: #0b1120;
         }
 
         .logo {
@@ -49,10 +98,15 @@
             color: #38bdf8;
         }
 
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
         nav a {
             color: #cbd5e1;
             text-decoration: none;
-            margin-left: 20px;
             font-size: 14px;
         }
 
@@ -61,89 +115,155 @@
         }
 
         .hero {
-            min-height: 75vh;
+            min-height: 78vh;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            padding: 80px 10%;
+            padding: 90px 10%;
+            background:
+                radial-gradient(circle at 85% 20%, #12304a 0%, transparent 35%),
+                #0b1120;
         }
 
         .hero span {
             color: #38bdf8;
             font-weight: bold;
+            letter-spacing: 2px;
+            font-size: 13px;
         }
 
         h1 {
-            font-size: clamp(36px, 6vw, 65px);
-            line-height: 1.2;
-            margin: 18px 0;
+            font-size: clamp(38px, 7vw, 72px);
+            line-height: 1.15;
+            margin: 20px 0;
+            max-width: 900px;
+        }
+
+        .hero h2 {
+            color: #38bdf8;
+            font-size: clamp(19px, 3vw, 26px);
+            font-weight: 500;
+            margin-bottom: 20px;
         }
 
         .hero p {
-            max-width: 650px;
+            max-width: 720px;
             color: #cbd5e1;
             font-size: 18px;
         }
 
         .button {
             display: inline-block;
-            margin-top: 28px;
-            padding: 12px 25px;
+            margin-top: 30px;
+            padding: 13px 26px;
             background: #0284c7;
             color: white;
             text-decoration: none;
             border-radius: 7px;
             width: fit-content;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background: #0369a1;
+            transform: translateY(-2px);
         }
 
         section {
-            padding: 65px 10%;
+            padding: 75px 10%;
+            scroll-margin-top: 25px;
         }
 
-        h2 {
-            font-size: 30px;
-            margin-bottom: 25px;
+        h2.section-title {
+            font-size: 32px;
+            margin-bottom: 28px;
             color: #38bdf8;
         }
 
         .content {
-            max-width: 850px;
+            max-width: 900px;
             color: #cbd5e1;
+        }
+
+        .content p {
+            margin-bottom: 18px;
+        }
+
+        .highlight {
+            color: #38bdf8;
+            font-weight: bold;
         }
 
         .projects {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 22px;
         }
 
         .card {
             background: #172235;
-            padding: 25px;
+            padding: 28px;
             border-radius: 12px;
             border: 1px solid #29374d;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+            transform: translateY(-4px);
         }
 
         .card h3 {
             color: #38bdf8;
-            margin-bottom: 12px;
+            margin-bottom: 14px;
+            font-size: 21px;
         }
 
         .card p {
             color: #cbd5e1;
         }
 
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .skill {
+            padding: 9px 16px;
+            background: #172235;
+            border: 1px solid #29374d;
+            border-radius: 20px;
+            color: #bae6fd;
+            font-size: 14px;
+        }
+
+        .links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            margin-top: 20px;
+        }
+
         .links a {
             color: #38bdf8;
             text-decoration: none;
-            margin-right: 20px;
+            font-weight: bold;
+        }
+
+        .links a:hover {
+            color: #7dd3fc;
+            text-decoration: underline;
         }
 
         footer {
             text-align: center;
-            padding: 25px;
+            padding: 30px 15px;
             color: #94a3b8;
             border-top: 1px solid #263247;
+            font-size: 14px;
         }
 
         @media (max-width: 600px) {
@@ -152,8 +272,22 @@
                 gap: 15px;
             }
 
-            nav a {
-                margin: 0 7px;
+            nav {
+                justify-content: center;
+                gap: 14px;
+            }
+
+            .hero {
+                min-height: 70vh;
+                padding: 65px 7%;
+            }
+
+            section {
+                padding: 55px 7%;
+            }
+
+            .hero p {
+                font-size: 16px;
             }
         }
     </style>
@@ -166,106 +300,188 @@
 
     <nav>
         <a href="#about">About</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
+        <a href="#skills">Interests</a>
         <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <main>
 
+    <!-- HERO SECTION -->
     <div class="hero">
         <span>STUDENT • INNOVATOR • ENTREPRENEUR</span>
 
         <h1>Bikila Tashome Yadasa</h1>
 
+        <h2>
+            Artificial Intelligence Student | AI Innovator |
+            Technology Entrepreneur
+        </h2>
+
         <p>
-            Artificial Intelligence student, technology enthusiast,
-            and founder of QE'EE AI. I am passionate about using
-            artificial intelligence and technology to solve real-world
-            challenges and create meaningful opportunities.
+            I am an Ethiopian AI student and the founder of QE'EE AI,
+            passionate about building practical technology solutions.
+            My goal is to explore the potential of artificial intelligence
+            to address real-world challenges and contribute to meaningful
+            innovation in Ethiopia and beyond.
         </p>
 
-        <a href="#about" class="button">Discover My Journey</a>
+        <a href="#about" class="button">Explore My Journey</a>
     </div>
 
+    <!-- ABOUT SECTION -->
     <section id="about">
-        <h2>About Me</h2>
+        <h2 class="section-title">About Me</h2>
 
         <div class="content">
             <p>
-                My name is Bikila Tashome Yadasa. I am a third-year
-                Artificial Intelligence student at the Federal Technical
-                and Vocational Training Institute in Addis Ababa, Ethiopia.
+                I am <span class="highlight">Bikila Tashome Yadasa</span>,
+                an Artificial Intelligence student, innovator, and
+                technology entrepreneur from Ethiopia.
             </p>
 
-            <br>
-
             <p>
-                My interests include Artificial Intelligence, machine
-                learning, software development, research, and innovation.
-                I enjoy learning new technologies and building practical
-                solutions that address challenges in my community.
+                I am currently in my third year of studying Artificial
+                Intelligence at
+                <span class="highlight">ETHIOPIAN TECHNICAL EXCELLANCE INSTITUTE</span>
+                in Addis Ababa, Ethiopia.
             </p>
 
-            <br>
+            <p>
+                My interests include artificial intelligence, machine
+                learning, Python programming, software development,
+                educational technology, and research. I enjoy transforming
+                ideas into practical projects and continuously developing
+                my technical and entrepreneurial skills.
+            </p>
 
             <p>
-                I am also the founder of QE'EE AI, an education-focused
-                AI initiative working to make learning more accessible
-                through technology.
+                I am the founder of <span class="highlight">QE'EE AI</span>,
+                an AI-focused initiative working toward making learning
+                more accessible through locally relevant educational
+                technology.
+            </p>
+
+            <p>
+                I believe innovation has no geographical boundaries.
+                I aspire to connect with international communities,
+                collaborate with talented people, participate in global
+                opportunities, and develop solutions that can create
+                positive impact beyond borders.
             </p>
         </div>
     </section>
 
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <h2 class="section-title">Education</h2>
+
+        <div class="content">
+            <h3 class="highlight">
+                ETHIOPIAN TECHNICAL EXCELLANCE INSTITUTE
+            </h3>
+
+            <p>
+                Bachelor-level studies in Artificial Intelligence
+            </p>
+
+            <p>
+                Third-Year Student | 2024 – Present
+            </p>
+
+            <p>
+                Addis Ababa, Ethiopia
+            </p>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
     <section id="projects">
-        <h2>My Projects</h2>
+        <h2 class="section-title">Projects & Innovation</h2>
 
         <div class="projects">
 
             <div class="card">
                 <h3>QE'EE AI</h3>
                 <p>
-                    An AI-powered learning platform focused on
-                    accessible and locally relevant education.
+                    Founder of an AI-powered educational initiative
+                    focused on accessible learning and locally relevant
+                    educational experiences.
                 </p>
             </div>
 
             <div class="card">
                 <h3>EduAI Hub</h3>
                 <p>
-                    An AI learning assistant project exploring
-                    educational chatbots and knowledge retrieval.
+                    An educational AI assistant project exploring
+                    AI-powered learning, conversational systems,
+                    and knowledge retrieval.
                 </p>
             </div>
 
             <div class="card">
-                <h3>AI & Technology</h3>
+                <h3>AI & Technology Innovation</h3>
                 <p>
-                    Exploring artificial intelligence, Python,
-                    machine learning, and practical technology solutions.
+                    Exploring Python, machine learning, software
+                    development, and practical technology solutions
+                    for real-world challenges.
                 </p>
             </div>
 
         </div>
     </section>
 
-    <section id="contact">
-        <h2>Connect With Me</h2>
+    <!-- SKILLS AND INTERESTS -->
+    <section id="skills">
+        <h2 class="section-title">Technical Interests</h2>
 
         <div class="content">
             <p>
-                I welcome opportunities to learn, collaborate,
-                exchange ideas, and contribute to meaningful projects.
+                I am continuously learning and developing my knowledge
+                in the following areas:
             </p>
 
-            <br>
+            <div class="skills">
+                <span class="skill">Artificial Intelligence</span>
+                <span class="skill">Machine Learning</span>
+                <span class="skill">Python</span>
+                <span class="skill">Software Development</span>
+                <span class="skill">AI Chatbots</span>
+                <span class="skill">Data Analysis</span>
+                <span class="skill">Research & Innovation</span>
+                <span class="skill">Educational Technology</span>
+                <span class="skill">Entrepreneurship</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <h2 class="section-title">Connect With Me</h2>
+
+        <div class="content">
+            <p>
+                I welcome opportunities to connect with researchers,
+                developers, entrepreneurs, innovators, organizations,
+                and technology communities around the world.
+            </p>
+
+            <p>
+                Let's exchange ideas, learn together, and explore
+                opportunities to build meaningful solutions.
+            </p>
 
             <div class="links">
-                <a href="https://www.linkedin.com/in/bikila-tashome-3a9878352/" target="_blank">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/bikila-tashome-3a9878352/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
 
-                <a href="https://github.com/biko-tashome" target="_blank">GitHub</a>
+                <a href="https://github.com/biko-tashome"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
 
-                <a href="https://x.com/BikilaTash" target="_blank">X</a>
+                <a href="https://x.com/BikilaTash"
+                   target="_blank" rel="noopener noreferrer">X</a>
             </div>
         </div>
     </section>
@@ -273,7 +489,9 @@
 </main>
 
 <footer>
-    © 2026 Bikila Tashome Yadasa. All rights reserved.
+    <p>© 2026 Bikila Tashome Yadasa. All rights reserved.</p>
+    <p>Artificial Intelligence | Innovation | Technology</p>
+    <p>Made in Ethiopia.</p>
 </footer>
 
 </body>
